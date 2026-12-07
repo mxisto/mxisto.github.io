@@ -3,13 +3,9 @@
 }
 
 bookshelf{
-/*
     background-image: url(pattern.jpg);
     background-repeat: repeat;
-*/
-/*
     padding: inherit;
-*/
     }
 
 category{
@@ -69,6 +65,14 @@ year{
 
 img{
     width:150px;
+}
+
+h1{
+    color: #0A20A0;
+    font-family: courier;
+    font-weight: bold;
+    text-align: center;
+    font-size: 35px; 
 }
 
 @media screen and (max-width : 906px){

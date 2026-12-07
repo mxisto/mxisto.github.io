@@ -3,6 +3,12 @@
 <?xml-stylesheet type="text/xsl" href="bookshelf.xsl"?>
 <bookshelf xmlns:html="http://www.w3.org/1999/xhtml">
     
+    <html:h1>Bookshelf (WIP)</html:h1>
+    <html:a href="../index.html">&lt;----- Back to Index</html:a>
+    <html:p>Books that I have been reading (or will read in the future)…</html:p>
+    <html:a href="https://www.loc.gov/catdir/cpso/lcco/">Library of Congress Classification</html:a>
+    <html:p> </html:p>
+    
     <category>D - History (General)</category>
     <subcategory>D111-203 - Medieval history</subcategory>
     <book>
