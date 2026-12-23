@@ -1,0 +1,74 @@
+<!DOCTYPE HTML>
+<html>
+    <html lang="">
+    <head>
+        <meta charset="utf-8">
+        <title>Random Numbers in (Free)Pascal</title>
+        <link rel="stylesheet" type="text/css" href="../../../stylesheets/main.css">
+        <meta name="viewport" content=
+        "width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <h1>Random Numbers in (Free)Pascal</h1>
+    <a href="../../../index.html">&lt;----- Back to Index </a>
+    
+    <div align="center">
+        <img src="../../../images/gifs/fpclogo.gif"></img>
+    </div>    
+
+    <p>Generating random numbers is done is Pascal by calling <b>Randomize</b>:</p>
+    
+<div class="codeblock">
+    <pre>
+<font color="#666666">{this program prints a random number from 0 to 24}</font>    
+PROGRAM RandomNum;
+VAR
+num : <font color="#2a6099">Integer</font>;
+    
+BEGIN
+
+Randomize;
+num := <span style="background: #fff5ce">Random(25)</span>;
+<font color="#2a6099">writeln</font>(num);
+
+END.
+    </pre>
+
+</div>
+
+<p>However, for numbers in an specific range (Free)Pascal does things differently from other languages:</p>
+
+<div class="codeblock">
+    <pre>
+<font color="#666666">{this program prints a random number between 16 and 99}</font>
+<b>PROGRAM</b> RandomNum;
+<b>VAR</b>
+num : <font color="#2a6099">Integer</font>;
+    
+<b>BEGIN</b>
+
+<span style="background: #fff5ce">Randomize;</span>
+num := <span style="background: #f7d1d5">Random(84)+16;</span>
+<font color="#2a6099">writeln</font>(num);
+
+<b>END.</b>
+    </pre>
+</div>
+
+<p><b>Why is that? Why do we need to insert 84 to get to 99?</b> In this case the syntax obeys the following rule:</p>
+
+<p style="font-family:courier;background:white;">Random<b>(</b>maximum - minimum + 1<b>)</b> + minimum</p>
+<p>So in the above case, 84 is <b>99 - 16 + 1</b></p>
+
+<p>In short, <b>Random()</b> generates a pseudo-random number from a initial seed via <b>Randomize</b>. In the first example we get <b>Random(n)</b> where <b><i>n</i></b> can be an integer between <b>0</b> until <b>n - 1</b>.</p>
+
+<p>In the second example, the <b>( ... ) + n</b> dislocates the range from <b>0..84</b> to <b>16..99</b>.
+    
+    <br></br>
+    <div align="center">
+        <img src="../../../images/webbuttons/underconstruction.gif"></img>
+    </div>
+</body>
+
+</html>
